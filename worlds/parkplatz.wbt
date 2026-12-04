@@ -1,0 +1,80 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/tesla/TeslaModel3.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.121617486188051 0.5029763781754834 -0.8557008531319648 0.5715783257017605
+  position -71.4301083653572 32.23866493258621 22.047750408857326
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Solid {
+  translation -14.5 0 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.239216 0.219608 0.27451
+        metalness 0
+      }
+      geometry Box {
+        size 15 30 0.5
+      }
+    }
+  ]
+  name "ground"
+  boundingObject Box {
+    size 1000 1000 1
+  }
+  locked TRUE
+}
+Solid {
+  translation -6.5 3 0.75
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.14902 0.635294 0.411765
+        metalness 0
+      }
+      geometry Box {
+        size 1 24 2
+      }
+    }
+  ]
+  name "hohe_hecke"
+  locked TRUE
+}
+Solid {
+  translation -22.5 0 0.6
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.14902 0.635294 0.411765
+        metalness 0
+      }
+      geometry Box {
+        size 1 30 0.75
+      }
+    }
+  ]
+  name "flache_hecke"
+  locked TRUE
+}
+DEF VEHICLE TeslaModel3 {
+  translation -8.42089 -4.2922 0.993128
+  rotation -0.007587293264132803 -0.007587443264197334 0.9999424301856766 1.57085
+  color 0.878431 0.105882 0.141176
+  name "tesla_1"
+  controller "<extern>"
+  sensorsSlotCenter [
+    GPS {
+    }
+    InertialUnit {
+    }
+  ]
+}

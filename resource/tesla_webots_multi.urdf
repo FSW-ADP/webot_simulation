@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<robot name="vehicle">
+  <webots>
+    <plugin type="webots_simulation.tesla_driver_multi.TeslaDriver">
+      <namespace>__NS__</namespace>
+      <controlMode>__CONTROL_MODE__</controlMode>
+    </plugin>
+    <device reference="gps" type="GPS">
+      <ros>
+        <topicName>gps</topicName>
+      </ros>
+    </device>
+    <device reference="front_lights" type="LED">
+      <ros>
+        <topicName>front_lights</topicName>
+      </ros>
+    </device>
+  </webots>
+</robot>

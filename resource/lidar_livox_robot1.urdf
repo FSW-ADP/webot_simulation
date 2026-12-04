@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot name="lidar_livox_robot1">
+  <webots>
+    <device reference="lidar" type="Lidar">
+      <ros>
+        <enabled>true</enabled>
+        <topicName>/livox/lidar</topicName>
+        <frameName>sim_lidar1</frameName>
+        <alwaysOn>true</alwaysOn>
+        <updateRate>10</updateRate>
+      </ros>
+    </device>
+  </webots>
+</robot>
